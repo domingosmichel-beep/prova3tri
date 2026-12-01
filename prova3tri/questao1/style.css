@@ -1,0 +1,14 @@
+header {
+    background-color: rgb(3, 3, 110);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+    align-items: center;
+}
+
+   footer {
+    background-color: rgb(16, 16, 108);
+    color: rgb(255, 255, 255);
+    text-align: center;
+ align-items: center;
+}

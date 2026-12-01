@@ -1,0 +1,1 @@
+caderno = {"verde", "azul", "amarelo", "vermelho", "roxo",}
